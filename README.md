@@ -6,7 +6,20 @@
 음성 인식 결과는 단계마다 사진과 글로 함께 보여줍니다. 판매하지 않고 오픈소스로 공개할 예정입니다.
 
 ## 설계 구상도
+v3 구상도
+![v3 구상도](docs/6.jpg)
 
+<details>
+<summary>설계 변천 과정</summary>
+
+![v1](docs/1.jpg)
+![v1](docs/2.jpg)
+
+![v1](docs/3.jpg)
+![v1](docs/4.jpg)
+![v1](docs/5.jpg)
+
+</details>
 
 ## 처리 흐름
 1. **STT**: Whisper로 음성을 텍스트로 변환하고 후처리합니다.
