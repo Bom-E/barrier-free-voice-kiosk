@@ -1,0 +1,21 @@
+[project]
+name = "barrier-free-kiosk"
+version = "0.1.0"
+description = "FastAPI skeleton for a barrier-free kiosk voice pipeline."
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi",
+    "uvicorn",
+    "pydantic-settings",
+    "torch>=2.12.1",
+    "chromadb>=1.5.9",
+    "voyageai>=0.5.0",
+    "openai>=2.45.0",
+    "ollama>=0.6.2",
+    "transformers>=5.13.0",
+    "httpx>=0.28.1",
+    "python-dotenv>=1.2.2",
+]
+
+[tool.ruff]
+line-length = 100
