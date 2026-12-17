@@ -1,8 +1,3 @@
-<<<<<<< HEAD
-# Barrier-Free Kiosk API
-
-FastAPI skeleton for a voice conversation pipeline.
-=======
 # barrier-free-voice-kiosk
 고령 사용자를 위한 음성 주문 키오스크
 
@@ -35,4 +30,3 @@ FastAPI skeleton for a voice conversation pipeline.
 - [ ] 파이프라인 스키마와 실행 흐름 설계
 - [ ] 핵심 모듈 구현
 - [ ] end-to-end 테스트
->>>>>>> d91cdbc2d440a2ef5b18e04f8f4443f2e68cdb84
